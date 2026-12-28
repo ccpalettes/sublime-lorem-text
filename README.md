@@ -63,6 +63,7 @@ inserted.
 - `default_word_count` *(Number)* The default number of words for each parapraph
 to be inserted.
 
+- `trailing_period` *(Boolean)* Set to `false` to omit the period at the end of each paragraph. Defaults to `true`.
 - `always_start_with_lorem_ipsum` *(Boolean)* If true, the generated text will
 always starts with "Lorem ipsum".
 

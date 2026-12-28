@@ -5,6 +5,9 @@
     // The default number of words for each parapraph to be inserted
     "default_word_count": 80,
 
+    // End each paragraph with a period.
+    "trailing_period": true,
+
     // If true, the generated text will always starts with "Lorem ipsum"
     "always_start_with_lorem_ipsum": true,
 

@@ -229,6 +229,8 @@ class LoremTextCommand(sublime_plugin.TextCommand):
             result = self.random_lorem_text(word_count, paragraph_count, start_with_lorem_ipsum)
         else:
             result = self.fixed_lorem_text(word_count, paragraph_count)
+        if not self.settings.get("trailing_period", True):
+            result = re.sub(r"(?m)\.$", "", result)
         self.view.replace(edit, region, result)
 
     def random_lorem_text(self, word_count, paragraph_count, start_with_lorem_ipsum):
